@@ -34,7 +34,14 @@ Every folder under [`projects/`](projects/) is self-contained and follows the sa
 
 ## Languages
 
-Python · TypeScript / JavaScript · Go · Rust · Java · Kotlin · C# · C / C++ · SQL · Shell, and more as the list calls for them.
+| Language | Projects |
+|---|---|
+| Python | 20 |
+| Java | 20 |
+| C# | 20 |
+| C / C++ | 20 |
+| SQL | 10 |
+| Shell scripting (Bash) | 10 |
 
 ## Repository layout
 
@@ -56,12 +63,16 @@ Open any project folder and follow its README. Most projects build and test with
 cd projects/NNN-project-name
 # Python
 pip install -e . && pytest
-# Node / TypeScript
-npm install && npm test
-# Go
-go test ./...
-# Rust
-cargo test
+# Java
+mvn test            # or: ./gradlew test
+# C#
+dotnet test
+# C / C++
+cmake -B build && cmake --build build && ctest --test-dir build
+# SQL
+make test           # runs the schema, seed data and query tests
+# Shell
+bats tests/
 ```
 
 ## How this repo is built
